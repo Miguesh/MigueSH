@@ -10,6 +10,7 @@ I hold an MSc in Global Business Management from ESC Rennes School of Business a
 
 | Project | What to review |
 | --- | --- |
+| [PLUSBNB](https://github.com/Miguesh/plusbnb-showcase) | A pricing and BI case study for short-term rentals. Compare a recommendation with an abstention on synthetic evidence, then explore revenue sensitivity and download the data for Power BI. Start with the [interactive demo](https://miguesh.github.io/plusbnb-showcase/). |
 | [Demand Forecast Engine](https://github.com/Miguesh/Demand-Forecast-Engine) | Forecasts rental occupancy, demand, and revenue. Compares models against a seasonal-naive baseline using rolling backtests and reports prediction intervals. Start with the [synthetic-data walkthrough](https://github.com/Miguesh/Demand-Forecast-Engine#quick-start). |
 | [Pricing Recommendation Engine](https://github.com/Miguesh/pricing-recommendation-engine-) | Turns comparable rental prices into an auditable price band, with evidence thresholds that let the service abstain. Review the [pricing contract](https://github.com/Miguesh/pricing-recommendation-engine-/blob/main/docs/contracts/PRICING_CONTRACT_V1.md). |
 | [CHALDE.AI Art Studio](https://github.com/Miguesh/chaldea-art-studio) | Traces digital assets from import to editorial review and delivery. The [BI case study](https://github.com/Miguesh/chaldea-art-studio/blob/main/docs/portfolio.md) includes CSV schemas, SQL queries, and KPI definitions for approval, coverage, and file integrity. |
